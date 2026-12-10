@@ -1,0 +1,10 @@
+{
+  "method": "z-score",
+  "target_size": [
+    224,
+    224
+  ],
+  "training_mean": 0.24807201325893402,
+  "training_std": 0.23837478458881378,
+  "seed": 42
+}

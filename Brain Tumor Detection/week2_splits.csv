@@ -1,0 +1,254 @@
+file_path,patient_id,tumor_type,slice_count,mask_path,split
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y1.jpg,y1,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y10.jpg,y10,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y100.JPG,y100,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y101.jpg,y101,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y102.jpg,y102,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y103.jpg,y103,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y104.jpg,y104,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y105.jpg,y105,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y106.jpg,y106,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y107.jpg,y107,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y108.jpg,y108,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y109.JPG,y109,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y11.jpg,y11,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y111.JPG,y111,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y112.JPG,y112,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y113.JPG,y113,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y114.JPG,y114,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y115.JPG,y115,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y116.JPG,y116,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y117.JPG,y117,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y12.jpg,y12,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y120.JPG,y120,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y13.jpg,y13,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y14.jpg,y14,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y146.JPG,y146,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y147.JPG,y147,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y148.JPG,y148,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y15.jpg,y15,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y153.jpg,y153,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y154.jpg,y154,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y155.JPG,y155,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y156.JPG,y156,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y157.JPG,y157,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y158.JPG,y158,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y159.JPG,y159,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y16.JPG,y16,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y160.JPG,y160,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y161.JPG,y161,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y162.jpg,y162,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y163.JPG,y163,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y164.JPG,y164,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y165.JPG,y165,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y166.JPG,y166,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y167.JPG,y167,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y168.jpg,y168,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y169.jpg,y169,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y17.jpg,y17,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y170.JPG,y170,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y18.JPG,y18,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y180.jpg,y180,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y181.jpg,y181,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y182.JPG,y182,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y183.jpg,y183,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y184.JPG,y184,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y185.jpg,y185,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y186.jpg,y186,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y187.jpg,y187,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y188.jpg,y188,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y19.JPG,y19,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y192.JPG,y192,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y193.JPG,y193,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y194.jpg,y194,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y195.JPG,y195,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y2.jpg,y2,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y20.jpg,y20,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y21.jpg,y21,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y22.jpg,y22,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y23.JPG,y23,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y24.jpg,y24,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y242.JPG,y242,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y243.JPG,y243,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y244.JPG,y244,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y245.jpg,y245,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y246.JPG,y246,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y247.JPG,y247,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y248.JPG,y248,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y249.JPG,y249,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y25.jpg,y25,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y250.jpg,y250,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y251.JPG,y251,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y252.jpg,y252,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y253.JPG,y253,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y254.jpg,y254,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y255.JPG,y255,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y256.JPG,y256,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y257.jpg,y257,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y258.JPG,y258,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y259.JPG,y259,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y26.jpg,y26,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y27.jpg,y27,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y28.jpg,y28,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y29.jpg,y29,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y3.jpg,y3,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y30.jpg,y30,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y31.jpg,y31,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y32.jpg,y32,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y33.jpg,y33,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y34.jpg,y34,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y35.jpg,y35,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y36.JPG,y36,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y37.jpg,y37,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y38.jpg,y38,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y39.jpg,y39,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y4.jpg,y4,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y40.JPG,y40,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y41.jpg,y41,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y42.jpg,y42,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y44.JPG,y44,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y45.JPG,y45,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y46.jpg,y46,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y47.JPG,y47,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y49.JPG,y49,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y50.JPG,y50,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y51.jpg,y51,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y52.jpg,y52,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y53.jpg,y53,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y54.jpg,y54,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y55.jpg,y55,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y56.jpg,y56,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y58.JPG,y58,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y59.JPG,y59,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y6.jpg,y6,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y60.jpg,y60,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y61.jpg,y61,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y62.jpg,y62,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y65.JPG,y65,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y66.JPG,y66,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y67.JPG,y67,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y69.jpg,y69,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y7.jpg,y7,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y70.jpg,y70,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y71.JPG,y71,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y73.jpg,y73,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y74.jpg,y74,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y75.JPG,y75,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y76.jpg,y76,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y77.jpg,y77,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y78.jpg,y78,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y79.jpg,y79,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y8.jpg,y8,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y81.jpg,y81,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y82.jpg,y82,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y85.JPG,y85,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y86.JPG,y86,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y89.JPG,y89,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y9.jpg,y9,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y90.jpg,y90,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y91.jpg,y91,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y92.jpg,y92,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y92.png,y92,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y95.jpg,y95,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y96.jpg,y96,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y97.JPG,y97,yes,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y98.JPG,y98,yes,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\yes\Y99.JPG,y99,yes,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\1 no.jpeg,1 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\10 no.jpg,10 no,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\11 no.jpg,11 no,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\12 no.jpg,12 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\13 no.jpg,13 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\14 no.jpg,14 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\15 no.jpg,15 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\17 no.jpg,17 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\18 no.jpg,18 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\19 no.jpg,19 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\2 no.jpeg,2 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\20 no.jpg,20 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\21 no.jpg,21 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\22 no.jpg,22 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\23 no.jpg,23 no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\24 no.jpg,24 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\25 no.jpg,25 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\26 no.jpg,26 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\27 no.jpg,27 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\28 no.jpg,28 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\29 no.jpg,29 no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\3 no.jpg,3 no,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\30 no.jpg,30 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\31 no.jpg,31 no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\32 no.jpg,32 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\33 no.jpg,33 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\34 no.jpg,34 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\35 no.jpg,35 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\36 no.jpg,36 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\37 no.jpg,37 no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\38 no.jpg,38 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\39 no.jpg,39 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\4 no.jpg,4 no,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\40 no.jpg,40 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\41 no.jpg,41 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\42 no.jpg,42 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\43 no.jpg,43 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\44no.jpg,44no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\45 no.jpg,45 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\46 no.jpg,46 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\47 no.jpg,47 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\48 no.jpeg,48 no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\49 no.jpg,49 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\5 no.jpg,5 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\50 no.jpg,50 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\6 no.jpg,6 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\7 no.jpg,7 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\8 no.jpg,8 no,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\9 no.jpg,9 no,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N1.JPG,n1,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N11.jpg,n11,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N15.jpg,n15,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N16.jpg,n16,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N17.jpg,n17,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N19.JPG,n19,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N2.JPG,n2,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N20.JPG,n20,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N21.jpg,n21,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N22.JPG,n22,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N26.JPG,n26,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N3.jpg,n3,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N5.jpg,n5,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\N6.jpg,n6,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 1.jpg,no 1,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 10.jpg,no 10,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 100.jpg,no 100,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 2.jpg,no 2,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 3.jpg,no 3,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 4.jpg,no 4,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 5.jpeg,no 5,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 6.jpg,no 6,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 7.jpeg,no 7,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 8.jpg,no 8,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 89.jpg,no 89,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 9.png,no 9,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 90.jpg,no 90,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 91.jpeg,no 91,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 92.jpg,no 92,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 923.jpg,no 923,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 94.jpg,no 94,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 95.jpg,no 95,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 96.jpg,no 96,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 97.jpg,no 97,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 98.jpg,no 98,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no 99.jpg,no 99,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\no.jpg,no,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No11.jpg,no11,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No12.jpg,no12,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No13.jpg,no13,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No14.jpg,no14,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No15.jpg,no15,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No16.jpg,no16,no,1,,validation
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No17.jpg,no17,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No18.jpg,no18,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No19.jpg,no19,no,1,,train
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No20.jpg,no20,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No21.jpg,no21,no,1,,test
+D:\brainybeam\new\Brain Tumor Detection\brain_tumor_dataset\no\No22.jpg,no22,no,1,,train

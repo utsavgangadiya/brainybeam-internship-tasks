@@ -1,0 +1,9 @@
+metric,value
+total_scans,253
+tumor_yes_scans,155
+tumor_no_scans,98
+unique_pseudo_patient_ids,252
+missing_patient_ids,0
+unreadable_images,0
+scans_with_mask,0
+scans_without_mask,253
